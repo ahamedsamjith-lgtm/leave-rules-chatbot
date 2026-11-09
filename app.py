@@ -10,7 +10,7 @@ from langchain_community.vectorstores import Chroma
 # the key now comes from Streamlit Secrets (not from Colab userdata)
 os.environ["GOOGLE_API_KEY"] = st.secrets["GOOGLE_API_KEY"]
 
-llm = ChatGoogleGenerativeAI(model="gemini-flash-lite-latest")
+llm = ChatGoogleGenerativeAI(model="gemini-3.1-flash-lite")
 
 #  the PDF is inside the project (no files.upload)
 pdf_name = "leave-rules-chatbot.pdf"
