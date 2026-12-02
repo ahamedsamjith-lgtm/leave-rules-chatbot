@@ -36,9 +36,6 @@ streamlit run app.py
 
 You need your own Google API key. Create a file called .streamlit/secrets.toml and put this in it:
 
-GOOGLE_API_KEY = "your key"
-
-Don't upload that file to GitHub.
 ## Limits
 
 It only knows this one PDF, and the answers depend on which chunks it finds. It's a learning project, so check the original rules before relying on an answer.
